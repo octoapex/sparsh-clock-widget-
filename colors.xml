@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="qc_bg">#9908090B</color>
+    <color name="qc_ivory">#F1F1EF</color>
+    <color name="qc_grey">#A0A4A7</color>
+    <color name="qc_dim">#777D82</color>
+    <color name="qc_gold">#AFC6D9</color>
+    <color name="qc_coral">#AFC6D9</color>
+    <color name="qc_sage">#55D69A</color>
+    <color name="qc_line">#303438</color>
+    <color name="qc_track">#24282C</color>
+</resources>
